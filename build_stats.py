@@ -240,6 +240,7 @@ def build_html(stats):
     html.append(f"""<!DOCTYPE html>
 <html lang="ru">
 <head>
+<script src="/migrate.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ЧВБ -- Статистика Чемпионатов Великобритании по ЧГК</title>

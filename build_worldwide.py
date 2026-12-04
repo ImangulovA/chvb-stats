@@ -486,6 +486,7 @@ def build_country_page(stats, country_name, country_genitive, back_link="../inde
     h.append(f"""<!DOCTYPE html>
 <html lang="ru">
 <head>
+<script src="/migrate.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{flag} Чемпионат {country_genitive} по ЧГК -- Статистика</title>
@@ -681,6 +682,7 @@ def build_index_page(all_country_stats, cross_stats, all_iron_men):
     h.append(f"""<!DOCTYPE html>
 <html lang="ru">
 <head>
+<script src="/migrate.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>🌍 Чемпионаты стран по ЧГК -- Мировая статистика</title>
