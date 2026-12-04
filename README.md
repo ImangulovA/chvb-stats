@@ -2,7 +2,7 @@
 
 Парсер и визуализатор данных с [rating.chgk.info](https://rating.chgk.info) для всех Чемпионатов Великобритании по интеллектуальным играм (2008--2026).
 
-**Результат**: [imangulova.github.io/chvb-stats](https://imangulova.github.io/chvb-stats/)
+**Результат**: [imangulov.uk/chvb-stats](https://imangulov.uk/chvb-stats/)
 
 ## Как это работает
 
